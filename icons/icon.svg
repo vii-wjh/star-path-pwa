@@ -1,0 +1,16 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="120" fill="#F4EFE6"/>
+  <rect x="44" y="44" width="424" height="424" rx="96" fill="#FFF8F1"/>
+  <circle cx="256" cy="256" r="126" fill="#EBCDB8"/>
+  <circle cx="256" cy="256" r="104" stroke="#A64B2A" stroke-width="8"/>
+  <path d="M256 130L276.239 214.761L362 235L276.239 255.239L256 340L235.761 255.239L150 235L235.761 214.761L256 130Z" fill="#A64B2A"/>
+  <circle cx="256" cy="108" r="18" fill="#A64B2A"/>
+  <circle cx="381" cy="162" r="12" fill="#D58C67"/>
+  <circle cx="132" cy="176" r="10" fill="#D58C67"/>
+  <circle cx="160" cy="344" r="14" fill="#D58C67"/>
+  <circle cx="366" cy="338" r="10" fill="#D58C67"/>
+  <path d="M256 76V44" stroke="#A64B2A" stroke-width="10" stroke-linecap="round"/>
+  <path d="M256 468V436" stroke="#A64B2A" stroke-width="10" stroke-linecap="round"/>
+  <path d="M76 256H44" stroke="#A64B2A" stroke-width="10" stroke-linecap="round"/>
+  <path d="M468 256H436" stroke="#A64B2A" stroke-width="10" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#f4efe6" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="靈魂羅盤" />
+    <meta
+      name="description"
+      content="依照你的南北交點與星群整理的個人靈魂課題、天份與行動提醒。"
+    />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>靈魂羅盤</title>
+  </head>
+  <body>
+    <div class="background-glow background-glow-a"></div>
+    <div class="background-glow background-glow-b"></div>
+    <main class="app-shell">
+      <header class="hero card">
+        <p class="eyebrow">Soul Map</p>
+        <h1>靈魂羅盤</h1>
+        <p class="hero-copy">
+          一個給你隨時打開、重新對焦的地方。這不是命定劇本，而是把你的星盤線索整理成可回看的方向。
+        </p>
+        <div class="hero-actions">
+          <button id="randomPromptButton" class="button button-primary">抽今天提醒</button>
+          <button id="copySummaryButton" class="button button-secondary">複製一句總結</button>
+        </div>
+        <section class="prompt-panel">
+          <p class="label">今天提醒</p>
+          <p id="promptText" class="prompt-text"></p>
+        </section>
+      </header>
+
+      <section class="grid two-up">
+        <article class="card">
+          <p class="label">你的主軸</p>
+          <h2>從感受很多的人，走向有結構的人</h2>
+          <p>
+            南交在巨蟹 3 宮，北交在魔羯 9 宮，代表你熟悉的是敏感、共感、日常連結與情緒流動；真正要長出的，是世界觀、紀律、長期目標與可被傳遞的方法。
+          </p>
+        </article>
+        <article class="card">
+          <p class="label">一句總結</p>
+          <h2 id="summaryText">
+            把深層感受、創造力與洞察力，鍛造成有作品、有觀點、有位置的人生。
+          </h2>
+        </article>
+      </section>
+
+      <section class="card section-block">
+        <p class="label">靈魂課題</p>
+        <h2>你現在正在學的三件事</h2>
+        <div class="grid three-up">
+          <article class="mini-card">
+            <h3>建立自己的權威</h3>
+            <p>不要只停留在情緒回應、熟悉圈層和安全感。你的路是定義自己的價值系統與人生方向。</p>
+          </article>
+          <article class="mini-card">
+            <h3>允許自己被看見</h3>
+            <p>獅子能量很強，但也帶著怕被評價的傷。你的作業不是藏起來，而是帶著不完美也敢表達。</p>
+          </article>
+          <article class="mini-card">
+            <h3>把敏感變成專業</h3>
+            <p>直覺、情緒感受和靈性觸覺都很強，但真正的進化是把它整理成內容、服務、作品或方法。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="card section-block">
+        <p class="label">天份配置</p>
+        <h2>你的能力鏈</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="timeline-sign">巨蟹</span>
+            <div>
+              <h3>感受力</h3>
+              <p>能讀懂情緒、氛圍、故事、記憶和人的需要。</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-sign">獅子</span>
+            <div>
+              <h3>表達力</h3>
+              <p>有存在感、創造慾和舞台感，適合透過作品與風格被記住。</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-sign">處女</span>
+            <div>
+              <h3>打磨力</h3>
+              <p>擅長整理、修正、分析與優化，把靈感變成可用成果。</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-sign">魔羯</span>
+            <div>
+              <h3>專業力</h3>
+              <p>最後會走向結構、方法、權威感與長期影響力。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid two-up">
+        <article class="card section-block">
+          <p class="label">適合試的方向</p>
+          <h2>先從這些開始</h2>
+          <ul class="list">
+            <li>知識型寫作 / 內容創作</li>
+            <li>教學 / 引導 / 知識轉譯</li>
+            <li>品牌敘事 / 文案 / 編輯企劃</li>
+            <li>成長與關係議題的陪伴型內容</li>
+            <li>帶有個人風格的創作品牌</li>
+          </ul>
+        </article>
+        <article class="card section-block">
+          <p class="label">前進問題</p>
+          <h2>當你迷惘時，回來問自己</h2>
+          <ul class="list">
+            <li>哪個主題，我願意用三年建立觀點？</li>
+            <li>我最自然的輸出方式是寫、說、教，還是整理？</li>
+            <li>什麼事情做完之後，我有生命力而不是被掏空？</li>
+            <li>我是在等情緒完美，還是真的不想做？</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="card section-block">
+        <div class="section-header">
+          <div>
+            <p class="label">靈感筆記</p>
+            <h2>把你剛想到的先留住</h2>
+          </div>
+          <button id="clearNotesButton" class="button button-secondary">清空筆記</button>
+        </div>
+        <textarea
+          id="notesInput"
+          class="notes-input"
+          placeholder="例如：我最近反覆想寫人性觀察、關係、成長，或想試著開一個主題帳號。"
+        ></textarea>
+        <p class="notes-hint">筆記會儲存在這台裝置的瀏覽器裡。</p>
+      </section>
+
+      <section class="card section-block">
+        <p class="label">你的星盤重點</p>
+        <h2>快速索引</h2>
+        <div class="chip-row">
+          <span class="chip">南交 巨蟹 3宮</span>
+          <span class="chip">北交 魔羯 9宮</span>
+          <span class="chip">獅子 4宮強</span>
+          <span class="chip">處女 5宮群星</span>
+          <span class="chip">魔羯 9宮群星</span>
+          <span class="chip">土星 水瓶 10宮</span>
+          <span class="chip">月亮 牡羊 12宮</span>
+          <span class="chip">冥王 天蠍 7宮</span>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
